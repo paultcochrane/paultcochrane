@@ -48,11 +48,11 @@ I can help you solve your organisation's hairiest problems. :boom:
 ## :blue_book: Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Various fixes for outside-of-Git directory reorganisations](https://peateasea.de/various-fixes-for-outside-of-git-directory-reorganisations/)
 - [Sure mate, buy me a bloody coffee](https://peateasea.de/sure-mate-buy-me-a-bloody-coffee/)
 - [Computational physics with Python: tool setup](https://peateasea.de/computational-physics-with-python-tool-setup/)
 - [I think the bots don’t like me anymore](https://peateasea.de/i-think-the-bots-dont-like-me-anymore/)
 - [Building LaTeX documents on GitHub](https://peateasea.de/building-latex-documents-on-github/)
-- [Finding a fisherman’s fastest path from shore to boat](https://peateasea.de/finding-a-fishermans-fastest-path/)
 <!-- BLOG-POST-LIST:END -->
 
 ## :sparkles: Support
