@@ -48,7 +48,7 @@ I can help you solve your organisation's hairiest problems. :boom:
 ## :blue_book: Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Various fixes for outside-of-Git directory reorganisations](https://peateasea.de/various-fixes-for-outside-of-git-directory-reorganisations/)
+- [Three-ish ways to add placeholders to Django form fields](https://peateasea.de/three-ish-ways-to-add-placeholders-to-django-form-fields/)
 - [Sure mate, buy me a bloody coffee](https://peateasea.de/sure-mate-buy-me-a-bloody-coffee/)
 - [Computational physics with Python: tool setup](https://peateasea.de/computational-physics-with-python-tool-setup/)
 - [I think the bots don’t like me anymore](https://peateasea.de/i-think-the-bots-dont-like-me-anymore/)
